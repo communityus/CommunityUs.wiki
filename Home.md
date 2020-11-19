@@ -46,6 +46,15 @@ sudo apt install openssl-libs
 sudo apt install openssl
 sudo apt install libcurl4-openssl-dev
 ```
+#Java
+```
+sudo apt -t jessie-backports install java8-sdk
+```
+#Expat
+```
+sudo apt -t jessie-backports install expat
+```
+
 ### QT
 https://gitlab.com/echads/secrets/-/blob/master/repos/start/Z010A
 ```
